@@ -28,7 +28,8 @@
 
         <!-- Mobile menu button -->
         <button class="md:hidden" @click="mobileMenuOpen = !mobileMenuOpen">
-          <component :is="mobileMenuOpen ? 'X' : 'Menu'" />
+          <X v-if="mobileMenuOpen" class="w-6 h-6" />
+          <Menu v-else class="w-6 h-6" />
         </button>
       </div>
     </div>
